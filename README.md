@@ -60,6 +60,10 @@ The previous single-page README is preserved unchanged:
 - 📄 [**OLD-README.md**](OLD-README.md) — English
 - 📄 [**OLD-README-Japanese.md**](OLD-README-Japanese.md) — 日本語
 
+## Contributing
+
+[Read the contributor guide and sign the organization CLA](CONTRIBUTING.md#how-to-sign).
+
 ## 📜 License
 
 Mecha Hayabusa is released under the [GNU AGPLv3](LICENSE) license.
